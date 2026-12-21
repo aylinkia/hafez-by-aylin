@@ -1,0 +1,22 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>فال حافظ | HAFEZ BY AYLIN</title><meta name="theme-color" content="#101D35">
+<link rel="preload" href="fonts/noto-nastaliq-urdu-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/vazirmatn-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head><body><main>
+<header><p class="logo" dir="ltr">HAFEZ <i>by</i> AYLIN</p></header>
+<section id="home"><h1>فال حافظ</h1><p>نیت کن؛ حافظ برایت می‌خواند.</p><button id="go" class="main">نیت کردم، فال بگیر</button></section>
+<section id="result" hidden>
+<article><h2 id="num"></h2><div id="poem"></div><small>سرودهٔ حافظ، متن از گنجور</small></article>
+<aside><h3>تعبیر</h3><p id="tabir"></p><small>متن سرگرمی از HAFEZ BY AYLIN است، نه از حافظ.</small></aside>
+<details id="make"><summary class="btn main">ساخت عکس یا ویدئوی فال</summary>
+<label>نام (اختیاری)<input id="name" maxlength="30"></label>
+<div id="themes" role="group" aria-label="قالب"></div>
+<details><summary>انتخاب ابیات (حداکثر ۸)</summary><div id="picks"></div></details>
+<canvas id="cv" width="1080" height="1920" aria-label="پیش‌نمایش"></canvas>
+<label>دکلمه (اختیاری): صدایی که اجازهٔ استفاده از آن را دارید<input id="audioFile" type="file" accept="audio/*"></label>
+<audio id="audio" controls hidden></audio>
+<button id="png" class="main">ساخت عکس</button><button id="vid" class="main">ساخت ویدئو</button>
+<p id="status" role="status"></p>
+<div id="out" hidden><div id="media"></div><p id="hint" hidden>برای ذخیره، انگشتت را روی عکس نگه دار.</p><a id="dl" class="btn">ذخیره</a><button id="share">اشتراک‌گذاری</button></div>
+</details>
+<button id="again">فال دوباره</button></section></main>
+<script src="data/poems.js"></script><script src="app.js"></script></body></html>
